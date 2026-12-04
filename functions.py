@@ -106,7 +106,7 @@ def agradecimento():
     caixa()
     print('ESTAMOS FINALIZANDO...\n')
     time.sleep(1)
-    print(f'{red}FINALIZADO...{green}\n')
+    print(f'{red}FINALIZANDO...{green}\n')
     time.sleep(1.5)
     print(f'{red}FINALIZADO!{green}')
     caixa()
