@@ -97,3 +97,14 @@ def tabuada():
 
         elif opcao == 2:
             break
+
+def agradecimento():
+    print()
+    print('OBRIGADO POR USAR ESTE CÓDIGO!\n')
+    time.sleep(1)
+    print('ESTAMOS FINALIZANDO...\n')
+    time.sleep(1)
+    print(f'{red}FINALIZADO...{green}\n')
+    time.sleep(1.5)
+    print(f'{red}FINALIZADO!{green}')
+    time.sleep(0.5)

@@ -1,4 +1,4 @@
-from functions import menu_inicial, tabuada, invalido_num
+from functions import menu_inicial, tabuada, invalido_num, agradecimento
 
 while True:
     opcao = menu_inicial()
@@ -8,7 +8,7 @@ while True:
         tabuada()
 
     elif opcao == 2:
-        break
+        agradecimento()
 
     else: 
         invalido_num()
