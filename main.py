@@ -1,12 +1,14 @@
-from functions import menu_inicial, tabuada
+from functions import menu_inicial, tabuada, invalido_num
 
-opcao = menu_inicial()
+while True:
+    opcao = menu_inicial()
 
-if opcao == 1:
-    tabuada()
 
-elif opcao == 2:
-    pass
+    if opcao == 1:
+        tabuada()
 
-else: 
-    print('Valor inválido')
+    elif opcao == 2:
+        break
+
+    else: 
+        invalido_num()
