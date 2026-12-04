@@ -16,12 +16,31 @@ def menu_inicial():
 
 def tabuada():
     while True:
-        try:
-            num = int(input('Digite um valor: '))
+        while True:
+            try:
+                num = int(input('Digite um valor: '))
+                break
+
+            except ValueError:
+                print('Valor inválido!')
+                print('Insira um valor númerico!')
+
+        for n in range(1,11):
+            print(f'{num} x {n} = {num*n}')
+
+        print('[1] - Reiniciar operação')
+        print('[2] - Sair')
+        
+        while True:
+            
+            try:
+                opcao = int(input('Alternativa: '))
+                break
+            except ValueError:
+                print('Valor inválido!')
+
+        if opcao == 1:
+            pass
+
+        elif opcao == 2:
             break
-
-        except ValueError:
-            print('Valor inválido')
-
-    for n in range(1,11):
-        print(f'{num} x {n} = {num*n}')
