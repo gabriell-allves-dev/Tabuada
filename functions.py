@@ -13,3 +13,15 @@ def menu_inicial():
             print('Valor inválido!')
             print('Digite uma alternativa do menu.')
     return opcao
+
+def tabuada():
+    while True:
+        try:
+            num = int(input('Digite um valor: '))
+            break
+
+        except ValueError:
+            print('Valor inválido')
+
+    for n in range(1,11):
+        print(f'{num} x {n} = {num*n}')
