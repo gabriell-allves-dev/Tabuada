@@ -9,6 +9,7 @@ while True:
 
     elif opcao == 2:
         agradecimento()
+        break
 
     else: 
         invalido_num()
