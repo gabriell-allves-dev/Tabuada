@@ -40,3 +40,10 @@ Projeto desenvolvido para praticar conceitos básicos de Python, como:
 - Funções.
 - Operações matemáticas.
 - Utilização de bibliotecas ``time``.
+
+## 👨‍💻 Autor
+Desenvolvido por: **Gabriel Alves**.
+GitHub: [@gabriell-allves-dev](https://github.com/gabriell-allves-dev) 
+
+---
+⭐ Se este projeto foi útil, considere deixar uma estrela no repositório!
