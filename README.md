@@ -1,4 +1,4 @@
-# 🧮 Tabuada em python
+# 🐍 Tabuada em python
 
 Uma tabuada simples desenvolvida em Python para praticar lógica de programação.
 
